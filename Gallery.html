@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MLN Traders - Gallery</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: linear-gradient(to right, #2c3e50, #27ae60);
+                text-align: center;
+                color: white;
+            }
+    
+            .gallery {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 10px;
+                padding: 20px;
+            }
+            .gallery a img {
+                width: 100%;
+                border-radius: 10px;
+                transition: transform 0.3s ease-in-out;
+            }
+            .gallery a img:hover {
+                transform: scale(1.1);
+            }
+    
+            /* Custom Lightbox Close Button */
+            .lb-close {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                font-size: 30px;
+                color: white !important;
+                background: rgba(0, 0, 0, 0.7);
+                border-radius: 50%;
+                padding: 5px 12px;
+                cursor: pointer;
+                z-index: 1000;
+            }
+    
+            /* Custom Lightbox Navigation Buttons */
+            .lb-prev, .lb-next {
+                font-size: 30px !important;
+                background: rgba(0, 0, 0, 0.6) !important;
+                padding: 10px;
+                border-radius: 50%;
+            }
+            .lb-prev:hover, .lb-next:hover {
+                background: rgba(255, 255, 255, 0.8) !important;
+                color: black !important;
+            }
+            footer {
+            background: #344250;
+            padding: 20px;
+            margin-top: 40px;
+            }
+            #loader {
+            position: fixed;
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(to right, #eb2c6f, #a3fa0e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease-out;
+        }
+
+        /* GIF Loader */
+        #loader img {
+            width: 1600px; /* Adjust size as needed */
+            height: 800px;
+        }
+
+        /* Hide content until page loads */
+        #content {
+            display: none;
+        }
+
+        </style>
+    </head>
+<body>
+    <div id="loader">
+        <img src="IMG/Ripple@1x-1.0s-200px-200px.gif" alt="Loading...">
+    </div>
+
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="#">
+                <img src="IMG/Co.png" style="width:60px; height:50px;" class="rounded-pill"/>
+                <h4>MLN Traders</h4>
+            </a>
+            <!--<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>-->
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a href="Coco.html" class="nav-link text-white">Home</a></li>
+                    <li class="nav-item"><a href="Products.html" class="nav-link text-white">Products</a></li>
+                    <li class="nav-item"><a href="Price.html" class="nav-link text-white">Price List</a></li>
+                    <li class="nav-item"><a href="Gallery.html" class="nav-link text-white">Gallery</a></li>
+                    <li class="nav-item"><a href="About.html" class="nav-link text-white">About us</a></li>
+                    <li class="nav-item dropdown">
+                        <button type="button" class="btn btn-dark dropdown-toggle" data-bs-toggle="dropdown">
+                            Coconut Uses
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="coconutUsesDropdown">
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Coconut#Culinary_uses">Culinary Uses</a></li>
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Coconut_oil">Coconut Oil Extraction</a></li>
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Copra">Copra Production</a></li>
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Coconut#Coir">Coir Production</a></li>
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Coconut#Timber">Timber Uses</a></li>
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Coconut#Leaves">Uses of Leaves</a></li>
+                            <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Coconut#Roots">Uses of Roots</a></li>
+                        </ul>
+            
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    
+    <div id="gallery" class="container">
+        <h1 class="my-4"><b>Gallery</b></h1>
+        <div class="gallery">
+            <a href="IMG/s1.jpg" data-lightbox="gallery" data-title="Gallery Image 1"><img src="IMG/s1.jpg" alt="Gallery Image 1"></a>
+            <a href="IMG/s2.jpg" data-lightbox="gallery" data-title="Gallery Image 2"><img src="IMG/s2.jpg" alt="Gallery Image 2"></a>
+            <a href="IMG/s3.jpg" data-lightbox="gallery" data-title="Gallery Image 3"><img src="IMG/s3.jpg" alt="Gallery Image 3"></a>
+            <a href="IMG/s4.jpg" data-lightbox="gallery" data-title="Gallery Image 4"><img src="IMG/s4.jpg" alt="Gallery Image 4"></a>
+            <a href="IMG/s5.jpg" data-lightbox="gallery" data-title="Gallery Image 5"><img src="IMG/s5.jpg" alt="Gallery Image 5"></a>
+            <a href="IMG/s6.jpg" data-lightbox="gallery" data-title="Gallery Image 6"><img src="IMG/s6.jpg" alt="Gallery Image 6"></a>
+            <a href="IMG/Tender-Coconut-Water.jpg" data-lightbox="gallery" data-title="Gallery Image 7"><img src="IMG/Tender-Coconut-Water.jpg" alt="Gallery Image 7"></a>
+            <a href="IMG/tropical-fruits-composition.jpg" data-lightbox="gallery" data-title="Gallery Image 8"><img src="IMG/tropical-fruits-composition.jpg" alt="Gallery Image 8"></a>
+            <a href="IMG/coconut-copra.jpg" data-lightbox="gallery" data-title="Gallery Image 9"><img src="IMG/coconut-copra.jpg" alt="Gallery Image 9"></a>
+            <a href="IMG/istockphoto-1181621477-612x612.jpg" data-lightbox="gallery" data-title="Gallery Image 10"><img src="IMG/istockphoto-1181621477-612x612.jpg" alt="Gallery Image 10"></a>
+            <a href="IMG/still-life-with-coconut-wooden-background.jpg" data-lightbox="gallery" data-title="Gallery Image 11"><img src="IMG/still-life-with-coconut-wooden-background.jpg" alt="Gallery Image 11"></a>
+            <a href="IMG/fresh-03.jpg" data-lightbox="gallery" data-title="Gallery Image 12"><img src="IMG/fresh-03.jpg" alt="Gallery Image 12"></a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MLN Traders | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // Show loader on page load
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("loader").style.display = "flex"; // Display loader
+            document.getElementById("content").style.display = "none"; // Hide content
+        });
+
+        // Hide the loader after 2 seconds and show content
+        setTimeout(function () {
+            document.getElementById("loader").style.opacity = "0"; // Fade out effect
+            setTimeout(() => {
+                document.getElementById("loader").style.display = "none"; // Hide loader completely
+                document.getElementById("content").style.display = "block"; // Show content
+            }, 500); // Allow fade effect to complete
+        }, 2000); // Adjust delay time (in milliseconds)
+    </script>
+</body>
+</html>
